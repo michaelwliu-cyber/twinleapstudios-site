@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hop Hop Jelly Privacy Policy | TwinLeap Studios</title>
-<meta name="description" content="Privacy policy for the Hop Hop Jelly Android game by TwinLeap Studios: camera use, fitness figures, data storage, deletion and children's privacy.">
+<meta name="description" content="Privacy policy for the Hop Hop Jelly Android game by TwinLeap Studios: camera use, optional gameplay analytics, local data, deletion and children's privacy.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://twinleapstudios.com/privacy-policy">
 <meta property="og:type" content="website">
@@ -37,7 +37,7 @@
 </div></div>
 <div class="prose">
   <h2>About this policy</h2>
-  <p>TwinLeap Studios provides Hop Hop Jelly. This policy describes the Android testing builds. Effective December 30, 2026; contact details updated December 31, 2026. Contact <a href="mailto:support@twinleapstudios.com">support@twinleapstudios.com</a> with questions or requests.</p>
+  <p>TwinLeap Studios provides Hop Hop Jelly. This policy describes the Android testing builds. Effective December 30, 2026; updated December 31, 2026 (including optional analytics from v0.6.10 where available). Contact <a href="mailto:support@twinleapstudios.com">support@twinleapstudios.com</a> with questions or requests.</p>
 
   <h2>Camera and body movement</h2>
   <p>Camera play uses the front camera and Google ML Kit pose detection to interpret body movement on the device. Camera access is requested for camera play; touch play does not require camera access. Camera frames and pose results are processed locally for gameplay and are not sent to TwinLeap Studios or its game servers. You can revoke camera permission in Android settings.</p>
@@ -51,8 +51,17 @@
   <h2>Technical data and internet use</h2>
   <p>The bundled Google ML Kit SDK may contact Google for technical purposes and send diagnostic and performance data, including app/device information, installation identifiers, configuration, SDK usage and errors. Google describes its SDK data practices at <a href="https://developers.google.com/ml-kit/terms">Google ML Kit terms</a>. The app checks internet connectivity to determine reward availability. This test build does not include a live advertising network, real-payment processing or an online game leaderboard; test offers are simulated. No personal data is sold by TwinLeap Studios.</p>
 
+  <h2>Optional gameplay analytics</h2>
+  <p>Starting with version 0.6.10 where available, gameplay analytics is optional and off by default. A player must use a named local profile, select an adult age category (18 or older) and separately opt in. The age choice stays on the device; no date of birth is requested or sent. Guest play, Children Mode, players under 18 and players of unknown age are excluded. Analytics is not required to play, unlock content or receive rewards.</p>
+
+  <h2>What analytics collects</h2>
+  <p>If you opt in, the app sends a randomly generated identifier for the consenting local profile, a random play-session identifier, character and world identifiers, game mode, start and completion events, and whether the build is a test or production build. The server adds the UTC date and time. We use this information to measure character and world popularity, play completion, daily activity and return rates (such as Day 1, 7 and 30 retention), and improve game design. These are pseudonymous identifiers, not player names. We do not send your nickname, camera images, recordings, pose or body-tracking data, weight, calories, jump counts, exercise measurements, precise location, advertising ID, email or contact information to the gameplay analytics database.</p>
+
+  <h2>Analytics storage, sharing and choices</h2>
+  <p>Analytics events are sent over HTTPS to our Supabase-hosted database in Ireland. Supabase provides hosting and may process connection details such as IP addresses and technical logs to operate and secure its service. Access to analytics reports is restricted to authorized studio users; we do not sell the data or use it for personalized advertising. Events in the analytics table are scheduled for deletion daily after 90 days; provider security logs and backups follow their applicable retention periods. Offline events are not queued for later upload, so reports cover only consenting, connected play. You can turn analytics off at any time in Privacy and analytics settings, without affecting the game. Turning it off stops new submissions; send your analytics ID from that settings screen to <a href="mailto:support@twinleapstudios.com">support@twinleapstudios.com</a> to request access or deletion of existing analytics records. Deleting a local player profile or uninstalling removes local settings but does not automatically delete remote records; save the analytics ID first if you wish to request deletion. Aggregated reports that no longer identify a profile may be retained.</p>
+
   <h2>Children and families</h2>
-  <p>Children Mode is intended for play with adult supervision. We do not ask children to provide an email address, real name, or account registration. Parents or guardians should help children choose a nickname, manage camera permissions and review any sharing outside Children Mode. A parent or guardian may contact us about privacy concerns or request guidance for deleting local data.</p>
+  <p>Children Mode is intended for play with adult supervision. We do not ask children to provide an email address, real name, or account registration. Gameplay analytics is disabled for Children Mode and for players under 18 or of unknown age, including guests. Parents or guardians should help children choose a nickname, manage camera permissions and review any sharing outside Children Mode. A parent or guardian may contact us about privacy concerns or request guidance for deleting local data.</p>
 
   <h2>Data retention and your choices</h2>
   <p>Local information remains on the device until removed. You can delete individual saved player profiles in the player menu or clear the app storage in Android settings to remove local app data, including recordings. Uninstalling removes app-private storage; Android device backup or transfer settings may preserve or restore eligible data, and copies shared with other apps remain subject to their own controls. Technical data held by Google is governed by its own policies.</p>
