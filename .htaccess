@@ -1,0 +1,12 @@
+# Used only if the site is hosted on Apache or LiteSpeed (for example DomaiNesia hosting).
+Options -Indexes -MultiViews
+DirectorySlash Off
+ErrorDocument 404 /404.html
+RewriteEngine On
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+RewriteRule ^ https://twinleapstudios.com%{REQUEST_URI} [R=301,L]
+RewriteCond %{HTTP_HOST} ^www\. [NC]
+RewriteRule ^ https://twinleapstudios.com%{REQUEST_URI} [R=301,L]
+RewriteCond %{DOCUMENT_ROOT}/$1.html -f
+RewriteRule ^(.+?)/?$ /$1.html [L]
